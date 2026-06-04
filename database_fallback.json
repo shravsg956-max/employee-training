@@ -1,0 +1,871 @@
+{
+    "users": [
+        {
+            "name": "Demo Manager",
+            "email": "manager@company.com",
+            "password": "manager123",
+            "role": "manager",
+            "created_at": "2026-06-02T06:03:02.226799",
+            "_id": "6a1e721636d0985260b571ea"
+        },
+        {
+            "name": "Demo Employee",
+            "email": "employee@company.com",
+            "password": "employee123",
+            "role": "employee",
+            "created_at": "2026-06-02T06:03:02.227953",
+            "_id": "6a1e721636d0985260b571eb"
+        },
+        {
+            "name": "Alice Developer",
+            "email": "alice@company.com",
+            "password": "alice123",
+            "role": "employee",
+            "created_at": "2026-06-02T06:03:02.245042",
+            "_id": "6a1e721636d0985260b571ec"
+        },
+        {
+            "name": "Bob Cloudsmith",
+            "email": "bob@company.com",
+            "password": "bob123",
+            "role": "employee",
+            "created_at": "2026-06-02T06:03:02.260118",
+            "_id": "6a1e721636d0985260b571ed"
+        }
+    ],
+    "training_materials": [
+        {
+            "title": "Generative AI Fundamentals",
+            "filename": "gen_ai_handbook.pdf",
+            "char_count": 8500,
+            "summary": {
+                "topics": [
+                    "Large Language Models",
+                    "Prompt Engineering",
+                    "Neural Networks",
+                    "Transformers"
+                ],
+                "objectives": [
+                    "Understand GPT & LLM foundational concepts",
+                    "Learn prompt engineering structures like RAG and zero-shot",
+                    "Know the safety concerns surrounding hallucination"
+                ],
+                "key_points": [
+                    "Transformers are the building blocks of modern GenAI models.",
+                    "RAG connects LLMs to external databases for accurate answers.",
+                    "Always inspect and verify LLM outputs to prevent hallucinations."
+                ]
+            },
+            "created_at": "2026-06-02T06:03:02.278328",
+            "_id": "6a1e721636d0985260b571ee"
+        },
+        {
+            "title": "AWS Cloud Essentials",
+            "filename": "aws_overview.docx",
+            "char_count": 9200,
+            "summary": {
+                "topics": [
+                    "EC2 Computing",
+                    "S3 Storage",
+                    "IAM Security",
+                    "VPC Networking"
+                ],
+                "objectives": [
+                    "Configure basic EC2 instances and IAM access policies",
+                    "Store data within secure S3 buckets",
+                    "Configure custom Virtual Private Cloud configurations"
+                ],
+                "key_points": [
+                    "EC2 provides virtual servers on demand.",
+                    "IAM controls resource authentication and permission schemes.",
+                    "The Shared Responsibility Model governs secure AWS deployments."
+                ]
+            },
+            "created_at": "2026-06-02T06:03:02.293427",
+            "_id": "6a1e721636d0985260b571ef"
+        }
+    ],
+    "quizzes": [
+        {
+            "material_id": "6a1e721636d0985260b571ee",
+            "title": "Generative AI Fundamentals",
+            "questions": [
+                {
+                    "id": "q1",
+                    "type": "mcq",
+                    "question": "What does GPT stand for in generative artificial intelligence?",
+                    "options": [
+                        "General Purpose Technology",
+                        "Generative Pre-trained Transformer",
+                        "Global Positioning Transmitter",
+                        "Graphical Processing Tool"
+                    ],
+                    "correct_answer": "Generative Pre-trained Transformer",
+                    "explanation": "GPT stands for Generative Pre-trained Transformer, reflecting its generative capabilities, pre-training phase, and the underlying Transformer architecture."
+                },
+                {
+                    "id": "q2",
+                    "type": "true_false",
+                    "question": "Generative AI models are strictly limited to text inputs and outputs.",
+                    "options": [
+                        "True",
+                        "False"
+                    ],
+                    "correct_answer": "False",
+                    "explanation": "Generative AI models are multimodal, capable of processing and generating text, images, audio, video, and code."
+                },
+                {
+                    "id": "q3",
+                    "type": "mcq",
+                    "question": "What is 'hallucination' in Large Language Models?",
+                    "options": [
+                        "When the model refuses to respond to a prompt",
+                        "When the model generates confident but factually incorrect or imaginary information",
+                        "When the model runs out of GPU memory",
+                        "When the model repeats the prompt indefinitely"
+                    ],
+                    "correct_answer": "When the model generates confident but factually incorrect or imaginary information",
+                    "explanation": "Hallucination refers to the generation of plausible-sounding but completely incorrect, false, or fabricated statements."
+                },
+                {
+                    "id": "q4",
+                    "type": "true_false",
+                    "question": "Fine-tuning an LLM requires training the model entirely from scratch using billions of parameters.",
+                    "options": [
+                        "True",
+                        "False"
+                    ],
+                    "correct_answer": "False",
+                    "explanation": "Fine-tuning takes a pre-trained model and adjusts a small subset of weights on a smaller, domain-specific dataset, which is much faster and cheaper."
+                },
+                {
+                    "id": "q5",
+                    "type": "mcq",
+                    "question": "Which neural network architecture introduced in 2017 forms the baseline for modern LLMs?",
+                    "options": [
+                        "Recurrent Neural Network (RNN)",
+                        "Convolutional Neural Network (CNN)",
+                        "Transformer Architecture",
+                        "Long Short-Term Memory (LSTM)"
+                    ],
+                    "correct_answer": "Transformer Architecture",
+                    "explanation": "The Transformer architecture, utilizing self-attention mechanisms, revolutionized natural language processing and serves as the baseline for modern LLMs."
+                },
+                {
+                    "id": "q6",
+                    "type": "true_false",
+                    "question": "Increasing the 'temperature' parameter when calling an LLM results in more creative and random responses.",
+                    "options": [
+                        "True",
+                        "False"
+                    ],
+                    "correct_answer": "True",
+                    "explanation": "Higher temperatures increase the probability of selecting less likely tokens, leading to more diverse and creative outputs."
+                },
+                {
+                    "id": "q7",
+                    "type": "mcq",
+                    "question": "What is the primary role of prompt engineering in generative AI applications?",
+                    "options": [
+                        "Writing python scripts to deploy AI servers",
+                        "Designing and optimizing input queries to guide LLM behavior and output formats",
+                        "Optimizing GPU core usage speeds",
+                        "Compiling massive datasets to pre-train foundation models"
+                    ],
+                    "correct_answer": "Designing and optimizing input queries to guide LLM behavior and output formats",
+                    "explanation": "Prompt engineering focuses on structuring inputs so that generative models produce accurate, formatted, and relevant responses."
+                },
+                {
+                    "id": "q8",
+                    "type": "short_answer",
+                    "question": "Briefly describe the purpose of Reinforcement Learning from Human Feedback (RLHF) in training LLMs.",
+                    "options": [],
+                    "correct_answer": "align model output, safety compliance, human preference, helpful and harmless",
+                    "explanation": "RLHF is used to align LLM behaviors with human values, safety criteria, and stylistic preferences by using human rankings to train a reward model."
+                },
+                {
+                    "id": "q9",
+                    "type": "mcq",
+                    "question": "What does RAG stand for in the context of improving AI accuracy?",
+                    "options": [
+                        "Rapid Application Generator",
+                        "Retrieval-Augmented Generation",
+                        "Random Attribute Grader",
+                        "Robotic Assembly Grid"
+                    ],
+                    "correct_answer": "Retrieval-Augmented Generation",
+                    "explanation": "Retrieval-Augmented Generation (RAG) fetches documents from external databases and appends them to the LLM prompt to ground answers in factual data."
+                },
+                {
+                    "id": "q10",
+                    "type": "short_answer",
+                    "question": "Explain the difference between zero-shot prompting and few-shot prompting.",
+                    "options": [],
+                    "correct_answer": "zero-shot has no examples, few-shot contains input-output examples, instruction only",
+                    "explanation": "Zero-shot prompting asks the model to perform a task without giving examples. Few-shot prompting provides one or more examples of the expected input and output."
+                }
+            ],
+            "created_at": "2026-06-02T06:03:02.305925",
+            "_id": "6a1e721636d0985260b571f0"
+        },
+        {
+            "material_id": "6a1e721636d0985260b571ef",
+            "title": "AWS Cloud Essentials",
+            "questions": [
+                {
+                    "id": "q1",
+                    "type": "mcq",
+                    "question": "Which AWS service provides resizable, on-demand virtual compute servers?",
+                    "options": [
+                        "Amazon S3",
+                        "Amazon EC2",
+                        "AWS Lambda",
+                        "Amazon RDS"
+                    ],
+                    "correct_answer": "Amazon EC2",
+                    "explanation": "Amazon EC2 (Elastic Compute Cloud) provides secure, resizable compute capacity in the cloud as virtual servers (instances)."
+                },
+                {
+                    "id": "q2",
+                    "type": "true_false",
+                    "question": "Amazon Simple Storage Service (S3) stores data flatly as key-value objects inside buckets.",
+                    "options": [
+                        "True",
+                        "False"
+                    ],
+                    "correct_answer": "True",
+                    "explanation": "Amazon S3 is an object storage service that stores files as objects within containers called buckets."
+                },
+                {
+                    "id": "q3",
+                    "type": "mcq",
+                    "question": "What is the primary role of AWS Identity and Access Management (IAM)?",
+                    "options": [
+                        "Monitoring network attack vectors",
+                        "Securely managing access to AWS services, users, groups, and resource permissions",
+                        "Encrypting static database storage files",
+                        "Automating software builds"
+                    ],
+                    "correct_answer": "Securely managing access to AWS services, users, groups, and resource permissions",
+                    "explanation": "AWS IAM allows you to specify who or what can access specific resources in your AWS account."
+                },
+                {
+                    "id": "q4",
+                    "type": "true_false",
+                    "question": "Amazon S3 Standard storage is designed for 99.999999999% (11 nines) of data durability.",
+                    "options": [
+                        "True",
+                        "False"
+                    ],
+                    "correct_answer": "True",
+                    "explanation": "S3 is designed to deliver 99.999999999% durability by automatically replicating files across multiple physical devices in different availability zones."
+                },
+                {
+                    "id": "q5",
+                    "type": "mcq",
+                    "question": "Which of the following is a fully-managed SQL relational database service in AWS?",
+                    "options": [
+                        "Amazon DynamoDB",
+                        "Amazon RDS",
+                        "Amazon ElastiCache",
+                        "Amazon Redshift"
+                    ],
+                    "correct_answer": "Amazon RDS",
+                    "explanation": "Amazon RDS (Relational Database Service) makes it easy to set up, operate, and scale SQL databases like MySQL, PostgreSQL, and Oracle in the cloud."
+                },
+                {
+                    "id": "q6",
+                    "type": "true_false",
+                    "question": "A Virtual Private Cloud (VPC) lets you launch AWS resources into a virtual network that you define.",
+                    "options": [
+                        "True",
+                        "False"
+                    ],
+                    "correct_answer": "True",
+                    "explanation": "A VPC gives you complete control over your virtual networking environment, including selection of IP ranges, subnets, and route tables."
+                },
+                {
+                    "id": "q7",
+                    "type": "mcq",
+                    "question": "What is the function of AWS CloudFront?",
+                    "options": [
+                        "Deploying firewall rules globally",
+                        "A global Content Delivery Network (CDN) that caches data locally near endpoints to reduce latency",
+                        "A dashboard to track active cloud billings",
+                        "An automated load balancer"
+                    ],
+                    "correct_answer": "A global Content Delivery Network (CDN) that caches data locally near endpoints to reduce latency",
+                    "explanation": "AWS CloudFront is a fast content delivery network service that securely delivers data, videos, applications, and APIs to customers globally with low latency."
+                },
+                {
+                    "id": "q8",
+                    "type": "short_answer",
+                    "question": "Explain the difference between AWS Security Groups and Network Access Control Lists (NACLs).",
+                    "options": [],
+                    "correct_answer": "security groups are stateful, NACLs are stateless, instance level vs subnet level",
+                    "explanation": "Security groups operate at the instance level and are stateful (returns are automatically allowed). NACLs operate at the subnet level and are stateless (explicit rules required for both directions)."
+                },
+                {
+                    "id": "q9",
+                    "type": "mcq",
+                    "question": "What AWS service is a serverless event-driven compute engine that runs code in response to triggers?",
+                    "options": [
+                        "Amazon EC2",
+                        "AWS Lambda",
+                        "AWS Elastic Beanstalk",
+                        "AWS CodeDeploy"
+                    ],
+                    "correct_answer": "AWS Lambda",
+                    "explanation": "AWS Lambda lets you run code without provisioning or managing servers, charging only for the compute time you consume."
+                },
+                {
+                    "id": "q10",
+                    "type": "short_answer",
+                    "question": "Describe the core concept of the AWS Shared Responsibility Model.",
+                    "options": [],
+                    "correct_answer": "security of the cloud, security in the cloud, shared responsibilities",
+                    "explanation": "AWS is responsible for security 'of' the cloud (infrastructure, hardware, networking). The customer is responsible for security 'in' the cloud (data, OS, configurations, firewall rules)."
+                }
+            ],
+            "created_at": "2026-06-02T06:03:02.320136",
+            "_id": "6a1e721636d0985260b571f1"
+        }
+    ],
+    "responses": [
+        {
+            "quiz_id": "6a1e721636d0985260b571f0",
+            "title": "Generative AI Fundamentals",
+            "employee_name": "Demo Employee",
+            "employee_email": "employee@company.com",
+            "responses": {
+                "q1": "Global Positioning Transmitter",
+                "q2": "True",
+                "q3": "When the model runs out of GPU memory",
+                "q4": "True",
+                "q5": "Convolutional Neural Network (CNN)",
+                "q6": "False",
+                "q7": "Designing and optimizing input queries to guide LLM behavior and output formats",
+                "q8": "yreeery",
+                "q9": "Retrieval-Augmented Generation",
+                "q10": "htektyrjhghg"
+            },
+            "results": [
+                {
+                    "id": "q1",
+                    "question": "What does GPT stand for in generative artificial intelligence?",
+                    "type": "mcq",
+                    "student_answer": "Global Positioning Transmitter",
+                    "correct_answer": "Generative Pre-trained Transformer",
+                    "is_correct": false,
+                    "score": 0.0,
+                    "max_score": 10.0,
+                    "feedback": "Incorrect. Correct answer: Generative Pre-trained Transformer. GPT stands for Generative Pre-trained Transformer, reflecting its generative capabilities, pre-training phase, and the underlying Transformer architecture."
+                },
+                {
+                    "id": "q2",
+                    "question": "Generative AI models are strictly limited to text inputs and outputs.",
+                    "type": "true_false",
+                    "student_answer": "True",
+                    "correct_answer": "False",
+                    "is_correct": false,
+                    "score": 0.0,
+                    "max_score": 10.0,
+                    "feedback": "Incorrect. Correct answer: False. Generative AI models are multimodal, capable of processing and generating text, images, audio, video, and code."
+                },
+                {
+                    "id": "q3",
+                    "question": "What is 'hallucination' in Large Language Models?",
+                    "type": "mcq",
+                    "student_answer": "When the model runs out of GPU memory",
+                    "correct_answer": "When the model generates confident but factually incorrect or imaginary information",
+                    "is_correct": false,
+                    "score": 0.0,
+                    "max_score": 10.0,
+                    "feedback": "Incorrect. Correct answer: When the model generates confident but factually incorrect or imaginary information. Hallucination refers to the generation of plausible-sounding but completely incorrect, false, or fabricated statements."
+                },
+                {
+                    "id": "q4",
+                    "question": "Fine-tuning an LLM requires training the model entirely from scratch using billions of parameters.",
+                    "type": "true_false",
+                    "student_answer": "True",
+                    "correct_answer": "False",
+                    "is_correct": false,
+                    "score": 0.0,
+                    "max_score": 10.0,
+                    "feedback": "Incorrect. Correct answer: False. Fine-tuning takes a pre-trained model and adjusts a small subset of weights on a smaller, domain-specific dataset, which is much faster and cheaper."
+                },
+                {
+                    "id": "q5",
+                    "question": "Which neural network architecture introduced in 2017 forms the baseline for modern LLMs?",
+                    "type": "mcq",
+                    "student_answer": "Convolutional Neural Network (CNN)",
+                    "correct_answer": "Transformer Architecture",
+                    "is_correct": false,
+                    "score": 0.0,
+                    "max_score": 10.0,
+                    "feedback": "Incorrect. Correct answer: Transformer Architecture. The Transformer architecture, utilizing self-attention mechanisms, revolutionized natural language processing and serves as the baseline for modern LLMs."
+                },
+                {
+                    "id": "q6",
+                    "question": "Increasing the 'temperature' parameter when calling an LLM results in more creative and random responses.",
+                    "type": "true_false",
+                    "student_answer": "False",
+                    "correct_answer": "True",
+                    "is_correct": false,
+                    "score": 0.0,
+                    "max_score": 10.0,
+                    "feedback": "Incorrect. Correct answer: True. Higher temperatures increase the probability of selecting less likely tokens, leading to more diverse and creative outputs."
+                },
+                {
+                    "id": "q7",
+                    "question": "What is the primary role of prompt engineering in generative AI applications?",
+                    "type": "mcq",
+                    "student_answer": "Designing and optimizing input queries to guide LLM behavior and output formats",
+                    "correct_answer": "Designing and optimizing input queries to guide LLM behavior and output formats",
+                    "is_correct": true,
+                    "score": 10.0,
+                    "max_score": 10.0,
+                    "feedback": "Correct! Prompt engineering focuses on structuring inputs so that generative models produce accurate, formatted, and relevant responses."
+                },
+                {
+                    "id": "q8",
+                    "question": "Briefly describe the purpose of Reinforcement Learning from Human Feedback (RLHF) in training LLMs.",
+                    "type": "short_answer",
+                    "student_answer": "yreeery",
+                    "correct_answer": "align model output, safety compliance, human preference, helpful and harmless",
+                    "is_correct": false,
+                    "score": 0.0,
+                    "max_score": 10.0,
+                    "feedback": "The answer does not seem to cover the required concepts. Please review the training material topics."
+                },
+                {
+                    "id": "q9",
+                    "question": "What does RAG stand for in the context of improving AI accuracy?",
+                    "type": "mcq",
+                    "student_answer": "Retrieval-Augmented Generation",
+                    "correct_answer": "Retrieval-Augmented Generation",
+                    "is_correct": true,
+                    "score": 10.0,
+                    "max_score": 10.0,
+                    "feedback": "Correct! Retrieval-Augmented Generation (RAG) fetches documents from external databases and appends them to the LLM prompt to ground answers in factual data."
+                },
+                {
+                    "id": "q10",
+                    "question": "Explain the difference between zero-shot prompting and few-shot prompting.",
+                    "type": "short_answer",
+                    "student_answer": "htektyrjhghg",
+                    "correct_answer": "zero-shot has no examples, few-shot contains input-output examples, instruction only",
+                    "is_correct": false,
+                    "score": 0.0,
+                    "max_score": 10.0,
+                    "feedback": "The answer does not seem to cover the required concepts. Please review the training material topics."
+                }
+            ],
+            "score": 20.0,
+            "percentage": 20.0,
+            "created_at": "2026-06-02T06:05:48.108407",
+            "_id": "6a1e72bc9b4f341a0f77c672"
+        },
+        {
+            "quiz_id": "6a1e721636d0985260b571f0",
+            "title": "Generative AI Fundamentals",
+            "employee_name": "Demo Employee",
+            "employee_email": "employee@company.com",
+            "responses": {
+                "q1": "Generative Pre-trained Transformer",
+                "q2": "False",
+                "q3": "When the model generates confident but factually incorrect or imaginary information",
+                "q4": "False",
+                "q5": "Transformer Architecture",
+                "q6": "True",
+                "q7": "Designing and optimizing input queries to guide LLM behavior and output formats",
+                "q8": "htrtkhthj",
+                "q9": "Retrieval-Augmented Generation",
+                "q10": "hmttejtjg"
+            },
+            "results": [
+                {
+                    "id": "q1",
+                    "question": "What does GPT stand for in generative artificial intelligence?",
+                    "type": "mcq",
+                    "student_answer": "Generative Pre-trained Transformer",
+                    "correct_answer": "Generative Pre-trained Transformer",
+                    "is_correct": true,
+                    "score": 10.0,
+                    "max_score": 10.0,
+                    "feedback": "Correct! GPT stands for Generative Pre-trained Transformer, reflecting its generative capabilities, pre-training phase, and the underlying Transformer architecture."
+                },
+                {
+                    "id": "q2",
+                    "question": "Generative AI models are strictly limited to text inputs and outputs.",
+                    "type": "true_false",
+                    "student_answer": "False",
+                    "correct_answer": "False",
+                    "is_correct": true,
+                    "score": 10.0,
+                    "max_score": 10.0,
+                    "feedback": "Correct! Generative AI models are multimodal, capable of processing and generating text, images, audio, video, and code."
+                },
+                {
+                    "id": "q3",
+                    "question": "What is 'hallucination' in Large Language Models?",
+                    "type": "mcq",
+                    "student_answer": "When the model generates confident but factually incorrect or imaginary information",
+                    "correct_answer": "When the model generates confident but factually incorrect or imaginary information",
+                    "is_correct": true,
+                    "score": 10.0,
+                    "max_score": 10.0,
+                    "feedback": "Correct! Hallucination refers to the generation of plausible-sounding but completely incorrect, false, or fabricated statements."
+                },
+                {
+                    "id": "q4",
+                    "question": "Fine-tuning an LLM requires training the model entirely from scratch using billions of parameters.",
+                    "type": "true_false",
+                    "student_answer": "False",
+                    "correct_answer": "False",
+                    "is_correct": true,
+                    "score": 10.0,
+                    "max_score": 10.0,
+                    "feedback": "Correct! Fine-tuning takes a pre-trained model and adjusts a small subset of weights on a smaller, domain-specific dataset, which is much faster and cheaper."
+                },
+                {
+                    "id": "q5",
+                    "question": "Which neural network architecture introduced in 2017 forms the baseline for modern LLMs?",
+                    "type": "mcq",
+                    "student_answer": "Transformer Architecture",
+                    "correct_answer": "Transformer Architecture",
+                    "is_correct": true,
+                    "score": 10.0,
+                    "max_score": 10.0,
+                    "feedback": "Correct! The Transformer architecture, utilizing self-attention mechanisms, revolutionized natural language processing and serves as the baseline for modern LLMs."
+                },
+                {
+                    "id": "q6",
+                    "question": "Increasing the 'temperature' parameter when calling an LLM results in more creative and random responses.",
+                    "type": "true_false",
+                    "student_answer": "True",
+                    "correct_answer": "True",
+                    "is_correct": true,
+                    "score": 10.0,
+                    "max_score": 10.0,
+                    "feedback": "Correct! Higher temperatures increase the probability of selecting less likely tokens, leading to more diverse and creative outputs."
+                },
+                {
+                    "id": "q7",
+                    "question": "What is the primary role of prompt engineering in generative AI applications?",
+                    "type": "mcq",
+                    "student_answer": "Designing and optimizing input queries to guide LLM behavior and output formats",
+                    "correct_answer": "Designing and optimizing input queries to guide LLM behavior and output formats",
+                    "is_correct": true,
+                    "score": 10.0,
+                    "max_score": 10.0,
+                    "feedback": "Correct! Prompt engineering focuses on structuring inputs so that generative models produce accurate, formatted, and relevant responses."
+                },
+                {
+                    "id": "q8",
+                    "question": "Briefly describe the purpose of Reinforcement Learning from Human Feedback (RLHF) in training LLMs.",
+                    "type": "short_answer",
+                    "student_answer": "htrtkhthj",
+                    "correct_answer": "align model output, safety compliance, human preference, helpful and harmless",
+                    "is_correct": false,
+                    "score": 0.0,
+                    "max_score": 10.0,
+                    "feedback": "The answer does not seem to cover the required concepts. Please review the training material topics."
+                },
+                {
+                    "id": "q9",
+                    "question": "What does RAG stand for in the context of improving AI accuracy?",
+                    "type": "mcq",
+                    "student_answer": "Retrieval-Augmented Generation",
+                    "correct_answer": "Retrieval-Augmented Generation",
+                    "is_correct": true,
+                    "score": 10.0,
+                    "max_score": 10.0,
+                    "feedback": "Correct! Retrieval-Augmented Generation (RAG) fetches documents from external databases and appends them to the LLM prompt to ground answers in factual data."
+                },
+                {
+                    "id": "q10",
+                    "question": "Explain the difference between zero-shot prompting and few-shot prompting.",
+                    "type": "short_answer",
+                    "student_answer": "hmttejtjg",
+                    "correct_answer": "zero-shot has no examples, few-shot contains input-output examples, instruction only",
+                    "is_correct": false,
+                    "score": 0.0,
+                    "max_score": 10.0,
+                    "feedback": "The answer does not seem to cover the required concepts. Please review the training material topics."
+                }
+            ],
+            "score": 80.0,
+            "percentage": 80.0,
+            "created_at": "2026-06-02T06:20:03.248659",
+            "_id": "6a1e76139b4f341a0f77c674"
+        },
+        {
+            "quiz_id": "6a1e721636d0985260b571f1",
+            "title": "AWS Cloud Essentials",
+            "employee_name": "Demo Employee",
+            "employee_email": "employee@company.com",
+            "responses": {
+                "q1": "Amazon EC2",
+                "q2": "True",
+                "q3": "Securely managing access to AWS services, users, groups, and resource permissions",
+                "q4": "True",
+                "q5": "Amazon ElastiCache",
+                "q6": "False",
+                "q7": "A global Content Delivery Network (CDN) that caches data locally near endpoints to reduce latency",
+                "q8": "hgtrytryti",
+                "q9": "AWS Lambda",
+                "q10": "jhgjhg"
+            },
+            "results": [
+                {
+                    "id": "q1",
+                    "question": "Which AWS service provides resizable, on-demand virtual compute servers?",
+                    "type": "mcq",
+                    "student_answer": "Amazon EC2",
+                    "correct_answer": "Amazon EC2",
+                    "is_correct": true,
+                    "score": 10.0,
+                    "max_score": 10.0,
+                    "feedback": "Correct! Amazon EC2 (Elastic Compute Cloud) provides secure, resizable compute capacity in the cloud as virtual servers (instances)."
+                },
+                {
+                    "id": "q2",
+                    "question": "Amazon Simple Storage Service (S3) stores data flatly as key-value objects inside buckets.",
+                    "type": "true_false",
+                    "student_answer": "True",
+                    "correct_answer": "True",
+                    "is_correct": true,
+                    "score": 10.0,
+                    "max_score": 10.0,
+                    "feedback": "Correct! Amazon S3 is an object storage service that stores files as objects within containers called buckets."
+                },
+                {
+                    "id": "q3",
+                    "question": "What is the primary role of AWS Identity and Access Management (IAM)?",
+                    "type": "mcq",
+                    "student_answer": "Securely managing access to AWS services, users, groups, and resource permissions",
+                    "correct_answer": "Securely managing access to AWS services, users, groups, and resource permissions",
+                    "is_correct": true,
+                    "score": 10.0,
+                    "max_score": 10.0,
+                    "feedback": "Correct! AWS IAM allows you to specify who or what can access specific resources in your AWS account."
+                },
+                {
+                    "id": "q4",
+                    "question": "Amazon S3 Standard storage is designed for 99.999999999% (11 nines) of data durability.",
+                    "type": "true_false",
+                    "student_answer": "True",
+                    "correct_answer": "True",
+                    "is_correct": true,
+                    "score": 10.0,
+                    "max_score": 10.0,
+                    "feedback": "Correct! S3 is designed to deliver 99.999999999% durability by automatically replicating files across multiple physical devices in different availability zones."
+                },
+                {
+                    "id": "q5",
+                    "question": "Which of the following is a fully-managed SQL relational database service in AWS?",
+                    "type": "mcq",
+                    "student_answer": "Amazon ElastiCache",
+                    "correct_answer": "Amazon RDS",
+                    "is_correct": false,
+                    "score": 0.0,
+                    "max_score": 10.0,
+                    "feedback": "Incorrect. Correct answer: Amazon RDS. Amazon RDS (Relational Database Service) makes it easy to set up, operate, and scale SQL databases like MySQL, PostgreSQL, and Oracle in the cloud."
+                },
+                {
+                    "id": "q6",
+                    "question": "A Virtual Private Cloud (VPC) lets you launch AWS resources into a virtual network that you define.",
+                    "type": "true_false",
+                    "student_answer": "False",
+                    "correct_answer": "True",
+                    "is_correct": false,
+                    "score": 0.0,
+                    "max_score": 10.0,
+                    "feedback": "Incorrect. Correct answer: True. A VPC gives you complete control over your virtual networking environment, including selection of IP ranges, subnets, and route tables."
+                },
+                {
+                    "id": "q7",
+                    "question": "What is the function of AWS CloudFront?",
+                    "type": "mcq",
+                    "student_answer": "A global Content Delivery Network (CDN) that caches data locally near endpoints to reduce latency",
+                    "correct_answer": "A global Content Delivery Network (CDN) that caches data locally near endpoints to reduce latency",
+                    "is_correct": true,
+                    "score": 10.0,
+                    "max_score": 10.0,
+                    "feedback": "Correct! AWS CloudFront is a fast content delivery network service that securely delivers data, videos, applications, and APIs to customers globally with low latency."
+                },
+                {
+                    "id": "q8",
+                    "question": "Explain the difference between AWS Security Groups and Network Access Control Lists (NACLs).",
+                    "type": "short_answer",
+                    "student_answer": "hgtrytryti",
+                    "correct_answer": "security groups are stateful, NACLs are stateless, instance level vs subnet level",
+                    "is_correct": false,
+                    "score": 0.0,
+                    "max_score": 10.0,
+                    "feedback": "The answer does not seem to cover the required concepts. Please review the training material topics."
+                },
+                {
+                    "id": "q9",
+                    "question": "What AWS service is a serverless event-driven compute engine that runs code in response to triggers?",
+                    "type": "mcq",
+                    "student_answer": "AWS Lambda",
+                    "correct_answer": "AWS Lambda",
+                    "is_correct": true,
+                    "score": 10.0,
+                    "max_score": 10.0,
+                    "feedback": "Correct! AWS Lambda lets you run code without provisioning or managing servers, charging only for the compute time you consume."
+                },
+                {
+                    "id": "q10",
+                    "question": "Describe the core concept of the AWS Shared Responsibility Model.",
+                    "type": "short_answer",
+                    "student_answer": "jhgjhg",
+                    "correct_answer": "security of the cloud, security in the cloud, shared responsibilities",
+                    "is_correct": false,
+                    "score": 0.0,
+                    "max_score": 10.0,
+                    "feedback": "The answer does not seem to cover the required concepts. Please review the training material topics."
+                }
+            ],
+            "score": 60.0,
+            "percentage": 60.0,
+            "created_at": "2026-06-02T07:11:24.395983",
+            "_id": "6a1e821c9b4f341a0f77c676"
+        }
+    ],
+    "feedback": [
+        {
+            "response_id": "6a1e72bc9b4f341a0f77c672",
+            "employee_email": "employee@company.com",
+            "quiz_id": "6a1e721636d0985260b571f0",
+            "summary": "Good overall attempt! You have strong skills in General participation and attempt, but need to focus on General IT Security awareness.",
+            "strengths": [
+                "General participation and attempt"
+            ],
+            "weaknesses": [
+                "General IT Security awareness"
+            ],
+            "recommendations": [
+                "Participate in the next IT Security general review session."
+            ],
+            "created_at": "2026-06-02T06:05:48.111105",
+            "_id": "6a1e72bc9b4f341a0f77c673"
+        },
+        {
+            "response_id": "6a1e76139b4f341a0f77c674",
+            "employee_email": "employee@company.com",
+            "quiz_id": "6a1e721636d0985260b571f0",
+            "summary": "Good overall attempt! You demonstrated complete mastery over all training concepts.",
+            "strengths": [
+                "General IT Security concepts"
+            ],
+            "weaknesses": [
+                "None! Excellent performance."
+            ],
+            "recommendations": [
+                "Keep up the great work! Share these security tips with your teammates."
+            ],
+            "created_at": "2026-06-02T06:20:03.256837",
+            "_id": "6a1e76139b4f341a0f77c675"
+        },
+        {
+            "response_id": "6a1e821c9b4f341a0f77c676",
+            "employee_email": "employee@company.com",
+            "quiz_id": "6a1e721636d0985260b571f1",
+            "summary": "Good overall attempt! You have strong skills in General participation and attempt, but need to focus on General IT Security awareness.",
+            "strengths": [
+                "General participation and attempt"
+            ],
+            "weaknesses": [
+                "General IT Security awareness"
+            ],
+            "recommendations": [
+                "Participate in the next IT Security general review session."
+            ],
+            "created_at": "2026-06-02T07:11:24.407075",
+            "_id": "6a1e821c9b4f341a0f77c677"
+        }
+    ],
+    "progress_reports": [
+        {
+            "employee_name": "Alice Developer",
+            "employee_email": "alice@company.com",
+            "quiz_id": "6a1e721636d0985260b571f0",
+            "quiz_title": "Generative AI Fundamentals",
+            "score": 90.0,
+            "max_score": 100.0,
+            "percentage": 90.0,
+            "weak_topics": [
+                "Hallucination risks"
+            ],
+            "strong_topics": [
+                "Transformer models",
+                "Prompt engineering"
+            ],
+            "completed": true,
+            "attempt_date": "2026-06-02T06:03:02.343151",
+            "_id": "6a1e721636d0985260b571f2",
+            "created_at": "2026-06-02T06:03:02.356756"
+        },
+        {
+            "employee_name": "Bob Cloudsmith",
+            "employee_email": "bob@company.com",
+            "quiz_id": "6a1e721636d0985260b571f1",
+            "quiz_title": "AWS Cloud Essentials",
+            "score": 80.0,
+            "max_score": 100.0,
+            "percentage": 80.0,
+            "weak_topics": [
+                "IAM Policies"
+            ],
+            "strong_topics": [
+                "EC2 Computing",
+                "VPC Networking"
+            ],
+            "completed": true,
+            "attempt_date": "2026-06-02T06:03:02.360023",
+            "_id": "6a1e721636d0985260b571f3",
+            "created_at": "2026-06-02T06:03:02.376520"
+        },
+        {
+            "employee_name": "Demo Employee",
+            "employee_email": "employee@company.com",
+            "quiz_id": "6a1e721636d0985260b571f0",
+            "quiz_title": "Generative AI Fundamentals",
+            "score": 80.0,
+            "max_score": 100.0,
+            "percentage": 80.0,
+            "weak_topics": [
+                "None! Excellent performance."
+            ],
+            "strong_topics": [
+                "General IT Security concepts"
+            ],
+            "completed": true,
+            "attempt_date": "2026-06-02T06:20:03.282064",
+            "_id": "6a1e721636d0985260b571f4",
+            "created_at": "2026-06-02T06:03:02.392143"
+        },
+        {
+            "employee_name": "Demo Employee",
+            "employee_email": "employee@company.com",
+            "quiz_id": "6a1e721636d0985260b571f1",
+            "quiz_title": "AWS Cloud Essentials",
+            "score": 60.0,
+            "max_score": 100.0,
+            "percentage": 60.0,
+            "weak_topics": [
+                "General IT Security awareness"
+            ],
+            "strong_topics": [
+                "General participation and attempt"
+            ],
+            "completed": true,
+            "attempt_date": "2026-06-02T07:11:24.430509",
+            "_id": "6a1e721636d0985260b571f5",
+            "created_at": "2026-06-02T06:03:02.418806"
+        }
+    ]
+}
